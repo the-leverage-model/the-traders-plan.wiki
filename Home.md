@@ -8,9 +8,14 @@ The Traders Plan's web presence consists of both a website and a number of lead 
 
 ## Websites
 
-* thetradersplan.com
-* members.thetradersplan.com
+* [[thetradersplan.com]]
+* [[members.thetradersplan.com]]
 
 ## Services
+
+* [[Active Campaign]]
+* [[ClickFunnels]]
+* [[Zapier]]
+* [[Stripe]]
 
 ## Custom Code
