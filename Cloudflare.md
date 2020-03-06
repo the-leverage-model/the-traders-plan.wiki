@@ -15,7 +15,7 @@ There are a number of records in DNS that were used for functions of the old cPa
 * cpcontacts (A)
 * mail (A)
 * webdisk (A)
-* whm (A) - This one should probably be left alone, as thetradersplan.com may be the hostname for Steven's HostGator server and thus this subdomain would be the primary access point for WHM. Need to investigate this.
+* **whm (A) - This one should probably be left alone, as thetradersplan.com may be the hostname for Steven's HostGator server and thus this subdomain would be the primary access point for WHM. Need to investigate this.**
 * cpanel (CNAME)
 * ftp (CNAME)
 * webmail (CNAME)
